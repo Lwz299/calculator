@@ -14,7 +14,7 @@ body {
 }
 
 .calculator {
-  width: 320px;
+  width: 340px;
   background: #ffffff;
   border-radius: 14px;
   padding: 16px;
@@ -39,6 +39,42 @@ h1 {
   margin-bottom: 12px;
   background: #f9fafb;
   color: #111827;
+}
+
+.history-panel {
+  height: 140px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #f9fafb;
+  margin-bottom: 12px;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.history-list {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.history-item {
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 6px 8px;
+}
+
+.history-expression {
+  font-size: 0.78rem;
+  color: #6b7280;
+  text-align: left;
+}
+
+.history-result {
+  font-size: 0.92rem;
+  color: #111827;
+  text-align: left;
+  font-weight: 700;
 }
 
 .buttons {
